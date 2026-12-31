@@ -1,0 +1,17 @@
+# 개인 설정과 비밀값
+.obsidian/
+.env
+.env.*
+*.local.*
+.local/
+
+# 원본 백업
+99-raw-backup/
+
+# 운영체제가 만드는 파일
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
