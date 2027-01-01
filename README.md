@@ -33,8 +33,8 @@ my-diary/
 ├─ 01-chats/          AI와 나눈 대화
 ├─ 02-playbooks/      다시 볼 메모와 방법
 └─ 03-tasks/          할 일과 작업 기록
-   ├─ open-tasks.md   지금 할 일 (바로 쓰기)
-   ├─ closed-tasks.md 끝난 일 (바로 쓰기)
+   ├─ 01-open-tasks.md   지금 할 일 (바로 쓰기)
+   ├─ 02-closed-tasks.md 끝난 일 (바로 쓰기)
    └─ logs/           날짜별 작업 기록
 ```
 
@@ -60,8 +60,8 @@ my-diary/
 
 | 남길 내용 | 내 다이어리의 파일 | 미리 보기 |
 |---|---|---|
-| 지금 할 일 · 나중에 결정할 일 | `03-tasks/open-tasks.md` | [open-tasks.md](starter/03-tasks/open-tasks.md) |
-| 끝난 일 · 중단한 일 · 대체된 일 | `03-tasks/closed-tasks.md` | [closed-tasks.md](starter/03-tasks/closed-tasks.md) |
+| 지금 할 일 · 나중에 결정할 일 | `03-tasks/01-open-tasks.md` | [01-open-tasks.md](starter/03-tasks/01-open-tasks.md) |
+| 끝난 일 · 중단한 일 · 대체된 일 | `03-tasks/02-closed-tasks.md` | [02-closed-tasks.md](starter/03-tasks/02-closed-tasks.md) |
 
 대화를 붙여 넣기 전에 이름, PC 경로, 비밀번호 같은 내용은 가려 주세요. 가리는 방법은 [설정 예시](config.example.md#저장하기-전에-가려-주세요)에 있습니다.
 
@@ -110,7 +110,7 @@ my-diary/
 3. **사용자**: 설문 문항 초안은 목요일 오후까지로 앞당겨 다시 정리해 주세요.
 4. **AI**: 반영했습니다. 1) 목요일 오후까지 설문 문항 초안 공유 2) 다음 주 화요일까지 디자인 시안 검토 의견 전달
 5. **사용자**: 감사합니다. 이 내용을 작업 기록으로 남겨 두겠습니다.
-6. **AI**: 좋습니다. `work-log.md` 사본의 ‘다음 일’ 칸에 적고, 계속 챙길 일이면 `open-tasks.md`에도 옮겨 두시면 됩니다.
+6. **AI**: 좋습니다. `work-log.md` 사본의 ‘다음 일’ 칸에 적고, 계속 챙길 일이면 `01-open-tasks.md`에도 옮겨 두시면 됩니다.
 
 ## AI에게 정리를 맡길 때
 
