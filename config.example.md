@@ -6,13 +6,15 @@
 
 ## 기록 위치
 
-이 폴더를 기준으로 한 경로(상대경로)로 적습니다.
+이 폴더를 기준으로 한 경로(상대경로)로 적습니다. `키` 열은 추후 외부 도구와 연결할 때 같은 이름을 맞추기 위한 참고 표기입니다.
 
-| 항목 | 예시 |
-|---|---|
-| AI 대화 | `starter/01-ai-chats/` |
-| 메모 | `starter/03-playbooks/` |
-| 작업 로그 | `starter/05-work-logs/` |
+| 항목 | 유형 | 키 | 예시 경로 |
+|---|---|---|---|
+| AI 대화 | 폴더(복제 양식) | `chats_dir` | `starter/01-chats/` |
+| 메모(플레이북) | 폴더(복제 양식) | `playbooks_dir` | `starter/02-playbooks/` |
+| 작업 기록 | 폴더(복제 양식) | `task_logs_dir` | `starter/03-tasks/logs/` |
+| 열린 과제 | 바로 쓰는 파일 | `open_tasks_file` | `starter/03-tasks/open-tasks.md` |
+| 닫힌 과제 | 바로 쓰는 파일 | `closed_tasks_file` | `starter/03-tasks/closed-tasks.md` |
 
 기록용 폴더를 따로 만드셨다면 그 폴더에 맞게 바꿔 주세요.
 
@@ -24,6 +26,7 @@
 | 자동 수집 | 사용 안 함 |
 | 동기화 | 사용 안 함 |
 | 업로드 | 사용 안 함 |
+| 도구 연동(선택) | 사용 안 함 (추후 공개 예정) |
 
 ## 출처 이름 예시
 
