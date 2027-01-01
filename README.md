@@ -1,6 +1,6 @@
 # my2nddiary (로컬판)
 
-AI와 나눈 대화, 다시 볼 메모, 작업 기록을 내 컴퓨터에 모아 두는 다이어리 양식입니다. 무료 메모 앱 [Obsidian](https://obsidian.md)에서 열어 씁니다.
+AI와 나눈 대화, 다시 볼 메모, 작업 기록, 지식 카드를 내 컴퓨터에 모아 두는 다이어리 양식입니다. 무료 메모 앱 [Obsidian](https://obsidian.md)에서 열어 씁니다.
 
 > my2nddiary로 첫 장을 펼치셨다면, 다음 업데이트는 여러분의 손으로 만들어 보세요. 쓸수록 나를 닮아 가는 다이어리가 되길 바랍니다.
 
@@ -26,19 +26,24 @@ GitHub 화면에서 보고 계시면 먼저 **Code → Download ZIP**으로 내�
 
 ### 2. Obsidian에서 열기
 
-Obsidian을 실행하고 **폴더를 보관함으로 열기(Open folder as vault)** 를 선택한 뒤, 방금 만든 `my-diary` 폴더를 지정합니다. 왼쪽에 아래처럼 폴더 3개가 보이면 준비가 끝났습니다.
+Obsidian을 실행하고 **폴더를 보관함으로 열기(Open folder as vault)** 를 선택한 뒤, 방금 만든 `my-diary` 폴더를 지정합니다. 왼쪽에 아래처럼 폴더 4개가 보이면 준비가 끝났습니다.
 
 ```text
 my-diary/
 ├─ 01-chats/          AI와 나눈 대화
-├─ 02-playbooks/      다시 볼 메모와 방법
-└─ 03-tasks/          할 일과 작업 기록
-   ├─ 01-open-tasks.md   지금 할 일 (바로 쓰기)
-   ├─ 02-closed-tasks.md 끝난 일 (바로 쓰기)
-   └─ logs/           날짜별 작업 기록
+├─ 02-playbooks/      나만의 작업 방법과 체크리스트
+├─ 03-tasks/          할 일과 작업 기록
+│  ├─ 01-open-tasks.md   지금 할 일 (바로 쓰기)
+│  ├─ 02-closed-tasks.md 끝난 일 (바로 쓰기)
+│  └─ logs/           날짜별 작업 기록
+└─ 04-wiki/           다시 꺼내 볼 지식 카드
+   ├─ _index.md          지식 카드 목차 (바로 쓰기)
+   └─ card.md            지식 카드 양식 (복제해서 쓰기)
 ```
 
-> **playbooks란?** 자주 꺼내 보는 메모, 나만의 작업 방법, 참고 규칙을 모아 두는 ‘참고서·매뉴얼’ 폴더를 뜻합니다.
+> **playbooks와 wiki는 어떻게 다른가요?**
+> - **`02-playbooks`** (“어떻게 할지”): 자주 쓰는 작업 순서, 체크리스트, 나만의 요령을 모아 두는 참고서입니다.
+> - **`04-wiki`** (“무엇인지·기준”): 반복해서 찾아볼 개념, 규정, 조사해 둔 핵심 지식을 1장 카드로 모아 두는 사전입니다. AI에게 질문할 때 웹 검색보다 이 폴더의 `_index.md`를 먼저 확인하도록 안내할 수 있습니다.
 
 ### 3. 첫 기록 적기
 
@@ -49,11 +54,12 @@ my-diary/
 | 남길 내용 | 내 다이어리의 폴더 | 양식 |
 |---|---|---|
 | AI와 나눈 대화 | `01-chats` | [chat.md](starter/01-chats/chat.md) |
-| 다시 볼 메모와 방법 | `02-playbooks` | [note.md](starter/02-playbooks/note.md) |
+| 나만의 작업 방법과 메모 | `02-playbooks` | [note.md](starter/02-playbooks/note.md) |
 | 날짜별 작업 기록 | `03-tasks/logs` | [work-log.md](starter/03-tasks/logs/work-log.md) |
+| 다시 꺼내 볼 지식 카드 | `04-wiki` | [card.md](starter/04-wiki/card.md) |
 
 1. 내 다이어리에서 양식 파일을 복제합니다. 파일 탐색기나 Finder에서 복사해 같은 폴더에 붙여 넣거나, Obsidian 왼쪽 목록에서 파일을 마우스 오른쪽 버튼으로 눌러 **사본 만들기(Make a copy)** 를 고르셔도 됩니다.
-2. 복제한 파일의 이름을 `2026-04-01-주간보고.md`처럼 바꿉니다.
+2. 복제한 파일의 이름을 `2026-04-01-주간보고.md`처럼 바꿉니다. 지식 카드는 날짜 없이 `연말정산-기준.md`처럼 주제명으로 지으셔도 됩니다.
 3. 제목과 필요한 칸만 채웁니다. 빈칸은 그대로 두셔도 됩니다.
 
 **바로 이어 쓰세요** (복제하지 않습니다)
@@ -62,6 +68,7 @@ my-diary/
 |---|---|---|
 | 지금 할 일 · 나중에 결정할 일 | `03-tasks/01-open-tasks.md` | [01-open-tasks.md](starter/03-tasks/01-open-tasks.md) |
 | 끝난 일 · 중단한 일 · 대체된 일 | `03-tasks/02-closed-tasks.md` | [02-closed-tasks.md](starter/03-tasks/02-closed-tasks.md) |
+| 지식 카드 목차 | `04-wiki/_index.md` | [_index.md](starter/04-wiki/_index.md) |
 
 대화를 붙여 넣기 전에 이름, PC 경로, 비밀번호 같은 내용은 가려 주세요. 가리는 방법은 [설정 예시](config.example.md#저장하기-전에-가려-주세요)에 있습니다.
 
@@ -115,6 +122,8 @@ my-diary/
 ## AI에게 정리를 맡길 때
 
 AI에게 내 다이어리 폴더의 위치와 함께 [AGENTS.md](AGENTS.md)를 보여 주세요. 원문을 보존하고 민감정보를 가리는 등 AI가 지킬 규칙이 적혀 있습니다. 안내에 나오는 `starter/`는 복사해 둔 내 다이어리 폴더로 바꿔 읽도록 알려 주시면 됩니다.
+
+대화 중 다시 꺼내 볼 지식이 정리됐을 때 “위키 카드로 저장해줘”처럼 요청하시면, AI가 `04-wiki/`에 카드를 만들고 `_index.md` 목차까지 함께 갱신하도록 규칙이 적혀 있습니다.
 
 기록 위치나 출처 이름을 정리해 두고 싶으시면 [설정 예시](config.example.md)를 참고해 주세요.
 

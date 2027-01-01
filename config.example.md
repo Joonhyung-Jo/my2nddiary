@@ -11,10 +11,12 @@
 | 항목 | 유형 | 키 | 예시 경로 |
 |---|---|---|---|
 | AI 대화 | 폴더(복제 양식) | `chats_dir` | `starter/01-chats/` |
-| 메모(플레이북) | 폴더(복제 양식) | `playbooks_dir` | `starter/02-playbooks/` |
+| 작업 방법(플레이북) | 폴더(복제 양식) | `playbooks_dir` | `starter/02-playbooks/` |
 | 작업 기록 | 폴더(복제 양식) | `task_logs_dir` | `starter/03-tasks/logs/` |
 | 열린 과제 | 바로 쓰는 파일 | `open_tasks_file` | `starter/03-tasks/01-open-tasks.md` |
 | 닫힌 과제 | 바로 쓰는 파일 | `closed_tasks_file` | `starter/03-tasks/02-closed-tasks.md` |
+| 지식 위키 | 폴더(복제 양식) | `wiki_dir` | `starter/04-wiki/` |
+| 지식 위키 목차 | 바로 쓰는 파일 | `wiki_index_file` | `starter/04-wiki/_index.md` |
 
 기록용 폴더를 따로 만드셨다면 그 폴더에 맞게 바꿔 주세요.
 
